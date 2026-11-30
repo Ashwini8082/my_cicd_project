@@ -37,9 +37,9 @@ jobs:
       - name: Build and Push Docker Image
         uses: mr-smithers-excellent/docker-build-push@v4
         with:
-          image: YOUR_DOCKERHUB_USERNAME/demo-app
+          image: ashu9848/demo-app
           registry: docker.io
-          username: ${{ secrets.DOCKER_USERNAME }}
-          password: ${{ secrets.DOCKER_PASSWORD }}
+          username: ashu9848
+          password: Ashwini@143
 
          
